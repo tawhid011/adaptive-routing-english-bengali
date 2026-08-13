@@ -1,0 +1,201 @@
+﻿id,pair_id,language,complexity,question,reference_answer
+1,1,English,Simple,What is the capital of Bangladesh?,Dhaka
+2,1,Bengali,Simple,বাংলাদেশের রাজধানী কী?,ঢাকা
+3,2,English,Simple,What is the capital of Japan?,Tokyo
+4,2,Bengali,Simple,জাপানের রাজধানী কী?,টোকিও
+5,3,English,Simple,What is the capital of France?,Paris
+6,3,Bengali,Simple,ফ্রান্সের রাজধানী কী?,প্যারিস
+7,4,English,Simple,What is the capital of India?,New Delhi
+8,4,Bengali,Simple,ভারতের রাজধানী কী?,নয়াদিল্লি
+9,5,English,Simple,What is the capital of China?,Beijing
+10,5,Bengali,Simple,চীনের রাজধানী কী?,বেইজিং
+11,6,English,Simple,What is the capital of Australia?,Canberra
+12,6,Bengali,Simple,অস্ট্রেলিয়ার রাজধানী কী?,ক্যানবেরা
+13,7,English,Simple,What is the capital of Canada?,Ottawa
+14,7,Bengali,Simple,কানাডার রাজধানী কী?,অটোয়া
+15,8,English,Simple,What is the capital of Italy?,Rome
+16,8,Bengali,Simple,ইতালির রাজধানী কী?,রোম
+17,9,English,Simple,What is the capital of Spain?,Madrid
+18,9,Bengali,Simple,স্পেনের রাজধানী কী?,মাদ্রিদ
+19,10,English,Simple,What is the capital of Germany?,Berlin
+20,10,Bengali,Simple,জার্মানির রাজধানী কী?,বার্লিন
+21,11,English,Simple,What is 5 plus 7?,12
+22,11,Bengali,Simple,৫ যোগ ৭ কত?,১২
+23,12,English,Simple,What is 9 minus 4?,5
+24,12,Bengali,Simple,৯ বিয়োগ ৪ কত?,৫
+25,13,English,Simple,What is 6 times 3?,18
+26,13,Bengali,Simple,৬ গুণ ৩ কত?,১৮
+27,14,English,Simple,What is 20 divided by 4?,5
+28,14,Bengali,Simple,২০ ভাগ ৪ কত?,৫
+29,15,English,Simple,What is 15 plus 8?,23
+30,15,Bengali,Simple,১৫ যোগ ৮ কত?,২৩
+31,16,English,Simple,What is 12 minus 7?,5
+32,16,Bengali,Simple,১২ বিয়োগ ৭ কত?,৫
+33,17,English,Simple,What is 4 times 8?,32
+34,17,Bengali,Simple,৪ গুণ ৮ কত?,৩২
+35,18,English,Simple,What is 18 divided by 3?,6
+36,18,Bengali,Simple,১৮ ভাগ ৩ কত?,৬
+37,19,English,Simple,What is 11 plus 9?,20
+38,19,Bengali,Simple,১১ যোগ ৯ কত?,২০
+39,20,English,Simple,What is 14 minus 6?,8
+40,20,Bengali,Simple,১৪ বিয়োগ ৬ কত?,৮
+41,21,English,Simple,What is the chemical symbol for water?,H2O
+42,21,Bengali,Simple,পানির রাসায়নিক সংকেত কী?,H2O
+43,22,English,Simple,What is the chemical symbol for oxygen?,O
+44,22,Bengali,Simple,অক্সিজেনের রাসায়নিক সংকেত কী?,O
+45,23,English,Simple,What is the chemical symbol for gold?,Au
+46,23,Bengali,Simple,সোনার রাসায়নিক সংকেত কী?,Au
+47,24,English,Simple,What is the chemical symbol for sodium?,Na
+48,24,Bengali,Simple,সোডিয়ামের রাসায়নিক সংকেত কী?,Na
+49,25,English,Simple,What is the chemical symbol for carbon?,C
+50,25,Bengali,Simple,কার্বনের রাসায়নিক সংকেত কী?,C
+51,26,English,Simple,What is the largest planet in the solar system?,Jupiter
+52,26,Bengali,Simple,সৌরজগতের সবচেয়ে বড় গ্রহ কোনটি?,বৃহস্পতি
+53,27,English,Simple,Which planet is known as the Red Planet?,Mars
+54,27,Bengali,Simple,কোন গ্রহকে লাল গ্রহ বলা হয়?,মঙ্গল
+55,28,English,Simple,Which planet is closest to the Sun?,Mercury
+56,28,Bengali,Simple,সূর্যের সবচেয়ে কাছের গ্রহ কোনটি?,বুধ
+57,29,English,Simple,What is Earth's natural satellite?,The Moon
+58,29,Bengali,Simple,পৃথিবীর প্রাকৃতিক উপগ্রহ কী?,চাঁদ
+59,30,English,Simple,What is the star at the center of the solar system?,The Sun
+60,30,Bengali,Simple,সৌরজগতের কেন্দ্রে থাকা নক্ষত্রটির নাম কী?,সূর্য
+61,31,English,Simple,How many days are in one week?,7
+62,31,Bengali,Simple,এক সপ্তাহে কত দিন থাকে?,৭
+63,32,English,Simple,How many months are in one year?,12
+64,32,Bengali,Simple,এক বছরে কত মাস থাকে?,১২
+65,33,English,Simple,How many hours are in one day?,24
+66,33,Bengali,Simple,এক দিনে কত ঘণ্টা থাকে?,২৪
+67,34,English,Simple,How many minutes are in one hour?,60
+68,34,Bengali,Simple,এক ঘণ্টায় কত মিনিট থাকে?,৬০
+69,35,English,Simple,How many seconds are in one minute?,60
+70,35,Bengali,Simple,এক মিনিটে কত সেকেন্ড থাকে?,৬০
+71,36,English,Simple,What is the national flower of Bangladesh?,Water lily
+72,36,Bengali,Simple,বাংলাদেশের জাতীয় ফুল কী?,শাপলা
+73,37,English,Simple,What is the national fruit of Bangladesh?,Jackfruit
+74,37,Bengali,Simple,বাংলাদেশের জাতীয় ফল কী?,কাঁঠাল
+75,38,English,Simple,What is the national animal of Bangladesh?,Royal Bengal Tiger
+76,38,Bengali,Simple,বাংলাদেশের জাতীয় প্রাণী কী?,রয়েল বেঙ্গল টাইগার
+77,39,English,Simple,Who wrote Romeo and Juliet?,William Shakespeare
+78,39,Bengali,Simple,রোমিও অ্যান্ড জুলিয়েট কে লিখেছেন?,উইলিয়াম শেক্সপিয়র
+79,40,English,Simple,Who wrote the poem Sonar Tori?,Rabindranath Tagore
+80,40,Bengali,Simple,সোনার তরী কবিতাটি কে লিখেছেন?,রবীন্দ্রনাথ ঠাকুর
+81,41,English,Simple,What is the opposite of hot?,Cold
+82,41,Bengali,Simple,গরমের বিপরীত শব্দ কী?,ঠান্ডা
+83,42,English,Simple,What is the opposite of big?,Small
+84,42,Bengali,Simple,বড়ের বিপরীত শব্দ কী?,ছোট
+85,43,English,Simple,What is the opposite of day?,Night
+86,43,Bengali,Simple,দিনের বিপরীত শব্দ কী?,রাত
+87,44,English,Simple,What is the opposite of fast?,Slow
+88,44,Bengali,Simple,দ্রুতের বিপরীত শব্দ কী?,ধীর
+89,45,English,Simple,What is the opposite of happy?,Sad
+90,45,Bengali,Simple,খুশির বিপরীত শব্দ কী?,দুঃখিত
+91,46,English,Simple,Which animal is known as the king of the jungle?,Lion
+92,46,Bengali,Simple,কোন প্রাণীকে জঙ্গলের রাজা বলা হয়?,সিংহ
+93,47,English,Simple,Which animal gives us wool?,Sheep
+94,47,Bengali,Simple,কোন প্রাণী থেকে আমরা উল পাই?,ভেড়া
+95,48,English,Simple,Which bird is known for mimicking human speech?,Parrot
+96,48,Bengali,Simple,কোন পাখি মানুষের কথা নকল করতে পারে?,টিয়া পাখি
+97,49,English,Simple,What do bees make?,Honey
+98,49,Bengali,Simple,মৌমাছি কী তৈরি করে?,মধু
+99,50,English,Simple,What color is the sky on a clear day?,Blue
+100,50,Bengali,Simple,পরিষ্কার দিনে আকাশের রং কী?,নীল
+101,51,English,Complex,Explain why fewer tokens can reduce language model computation.,"Fewer tokens require fewer processing operations, so computation time and energy can decrease."
+102,51,Bengali,Complex,ভাষা মডেলে কম টোকেন থাকলে গণনার খরচ কেন কমতে পারে ব্যাখ্যা করো।,"কম টোকেন প্রক্রিয়াকরণে কম গণনা লাগে, তাই সময় ও শক্তির খরচ কমতে পারে।"
+103,52,English,Complex,Compare static inference and adaptive model routing.,"Static inference uses the same model for every request, while adaptive routing selects resources according to query complexity."
+104,52,Bengali,Complex,স্থির ইনফারেন্স এবং অভিযোজিত মডেল রাউটিংয়ের তুলনা করো।,"স্থির ইনফারেন্সে সব প্রশ্নে একই মডেল ব্যবহৃত হয়, আর অভিযোজিত রাউটিংয়ে প্রশ্নের জটিলতা অনুযায়ী রিসোর্স নির্বাচন করা হয়।"
+105,53,English,Complex,Why can Bengali require more tokens than English in a multilingual tokenizer?,A tokenizer less optimized for Bengali may split Bengali script and words into more subword units.
+106,53,Bengali,Complex,বহুভাষিক টোকেনাইজারে বাংলা ভাষায় ইংরেজির চেয়ে বেশি টোকেন কেন লাগতে পারে?,বাংলার জন্য কম উপযোগী টোকেনাইজার বাংলা লিপি ও শব্দকে বেশি সাবওয়ার্ডে ভাগ করতে পারে।
+107,54,English,Complex,Explain how a smaller model can reduce inference cost for easy questions.,A smaller model has fewer parameters and generally uses less computation and memory per token.
+108,54,Bengali,Complex,সহজ প্রশ্নের জন্য ছোট মডেল ব্যবহার করলে ইনফারেন্স খরচ কীভাবে কমে ব্যাখ্যা করো।,ছোট মডেলে কম প্যারামিটার থাকে এবং প্রতিটি টোকেনের জন্য কম গণনা ও মেমোরি লাগে।
+109,55,English,Complex,Describe one risk of aggressive early exit in a language model.,The model may stop too early and produce an incomplete or less accurate answer.
+110,55,Bengali,Complex,ভাষা মডেলে খুব দ্রুত আর্লি এক্সিট ব্যবহারের একটি ঝুঁকি বর্ণনা করো।,মডেল খুব দ্রুত গণনা বন্ধ করলে উত্তর অসম্পূর্ণ বা কম সঠিক হতে পারে।
+111,56,English,Complex,Why should English and Bengali questions be semantically parallel in an experiment?,Parallel questions control content difficulty and allow language-related differences to be measured more fairly.
+112,56,Bengali,Complex,একটি পরীক্ষায় ইংরেজি ও বাংলা প্রশ্ন অর্থগতভাবে সমতুল্য হওয়া কেন জরুরি?,সমতুল্য প্রশ্ন বিষয়ের কঠিনতা নিয়ন্ত্রণ করে ভাষাগত পার্থক্য ন্যায্যভাবে মাপতে সাহায্য করে।
+113,57,English,Complex,Explain why latency alone is not equal to energy consumption.,"Energy depends on both power and time, so equal latency may still consume different amounts of energy."
+114,57,Bengali,Complex,শুধু লেটেন্সি দিয়ে শক্তি খরচ পুরোপুরি বোঝা যায় না কেন ব্যাখ্যা করো।,"শক্তি খরচ সময় ও পাওয়ার দুটির উপর নির্ভর করে, তাই একই লেটেন্সিতেও ভিন্ন শক্তি খরচ হতে পারে।"
+115,58,English,Complex,How can language-specific calibration improve adaptive inference?,It tunes thresholds or routing decisions to match each language's tokenization and model behavior.
+116,58,Bengali,Complex,ভাষা-নির্দিষ্ট ক্যালিব্রেশন কীভাবে অভিযোজিত ইনফারেন্স উন্নত করতে পারে?,এটি প্রতিটি ভাষার টোকেনাইজেশন ও মডেল আচরণের সঙ্গে মিল রেখে থ্রেশহোল্ড বা রাউটিং সিদ্ধান্ত ঠিক করতে পারে।
+117,59,English,Complex,Explain one limitation of an estimated energy proxy.,It does not directly measure actual hardware energy in Joules and may miss some system components.
+118,59,Bengali,Complex,আনুমানিক এনার্জি প্রক্সির একটি সীমাবদ্ধতা ব্যাখ্যা করো।,এটি সরাসরি জুলে হার্ডওয়্যার শক্তি মাপে না এবং সিস্টেমের সব উপাদানের খরচ নাও ধরতে পারে।
+119,60,English,Complex,Why are repeated experiment runs useful when measuring model latency?,"Repeated runs reduce random timing noise, warm-up effects, and temporary hardware variation."
+120,60,Bengali,Complex,মডেলের লেটেন্সি মাপার সময় একই পরীক্ষা বারবার চালানো কেন উপকারী?,"বারবার চালালে র‌্যান্ডম সময়ের পরিবর্তন, ওয়ার্ম-আপ প্রভাব এবং হার্ডওয়্যার ভ্যারিয়েশন কমে যায়।"
+121,61,English,Complex,Explain why model size affects inference latency.,Larger models have more parameters and usually require more computation for each token.
+122,61,Bengali,Complex,মডেলের আকার ইনফারেন্স লেটেন্সিকে কেন প্রভাবিত করে ব্যাখ্যা করো।,বড় মডেলে বেশি প্যারামিটার থাকে এবং প্রতিটি টোকেনের জন্য সাধারণত বেশি গণনা লাগে।
+123,62,English,Complex,Describe how tokenization affects the context window of a language model.,Text that uses more tokens fills a limited context window faster and leaves less room for other content.
+124,62,Bengali,Complex,টোকেনাইজেশন ভাষা মডেলের কনটেক্সট উইন্ডোকে কীভাবে প্রভাবিত করে বর্ণনা করো।,বেশি টোকেন ব্যবহার করা লেখা সীমিত কনটেক্সট উইন্ডো দ্রুত পূর্ণ করে এবং অন্য বিষয়ের জন্য কম জায়গা রাখে।
+125,63,English,Complex,Why is output length important for language model serving cost?,"Each generated token requires computation, so longer outputs usually increase serving cost."
+126,63,Bengali,Complex,ভাষা মডেল সার্ভিংয়ের খরচে আউটপুটের দৈর্ঘ্য কেন গুরুত্বপূর্ণ?,"প্রতিটি তৈরি হওয়া টোকেনের জন্য গণনা লাগে, তাই দীর্ঘ আউটপুট সাধারণত সার্ভিং খরচ বাড়ায়।"
+127,64,English,Complex,Explain how batch size can affect GPU efficiency.,"A suitable batch size can improve GPU utilization, but a very large batch may exceed memory limits."
+128,64,Bengali,Complex,ব্যাচ সাইজ কীভাবে GPU দক্ষতাকে প্রভাবিত করতে পারে ব্যাখ্যা করো।,"উপযুক্ত ব্যাচ সাইজ GPU ব্যবহার বাড়াতে পারে, কিন্তু খুব বড় ব্যাচ মেমোরি সীমা অতিক্রম করতে পারে।"
+129,65,English,Complex,Why is it important to keep hardware settings fixed during an experiment?,Fixed settings reduce confounding factors and make results between conditions comparable.
+130,65,Bengali,Complex,একটি পরীক্ষার সময় হার্ডওয়্যার সেটিংস স্থির রাখা কেন গুরুত্বপূর্ণ?,স্থির সেটিংস বিভ্রান্তিকর প্রভাব কমায় এবং বিভিন্ন অবস্থার ফল তুলনাযোগ্য করে।
+131,66,English,Complex,Explain the difference between a token and a word.,"A word is a linguistic unit, while a token is produced by a tokenizer and may be a whole word or part of one."
+132,66,Bengali,Complex,টোকেন এবং শব্দের মধ্যে পার্থক্য ব্যাখ্যা করো।,"শব্দ একটি ভাষাগত একক, আর টোকেন টোকেনাইজার তৈরি করে; এটি পুরো শব্দ বা শব্দের অংশ হতে পারে।"
+133,67,English,Complex,Why can a fixed token-count complexity rule be unfair across languages?,"Equivalent text can have different token counts across languages, so token count may reflect tokenizer behavior rather than true difficulty."
+134,67,Bengali,Complex,স্থির টোকেন-সংখ্যাভিত্তিক জটিলতার নিয়ম বিভিন্ন ভাষার জন্য কেন অন্যায্য হতে পারে?,"সমতুল্য লেখায় বিভিন্ন ভাষায় ভিন্ন টোকেন সংখ্যা হতে পারে, তাই টোকেন সংখ্যা আসল জটিলতার বদলে টোকেনাইজারের আচরণ দেখাতে পারে।"
+135,68,English,Complex,Describe one advantage of using open-source models in research.,"Researchers can inspect, reproduce, modify, and measure the model locally."
+136,68,Bengali,Complex,গবেষণায় ওপেন-সোর্স মডেল ব্যবহারের একটি সুবিধা বর্ণনা করো।,"গবেষকরা মডেলটি পরীক্ষা, পুনরুৎপাদন, পরিবর্তন এবং স্থানীয়ভাবে পরিমাপ করতে পারেন।"
+137,69,English,Complex,Explain why a warm-up run is used before performance measurement.,Warm-up prepares the model and GPU so initial overhead does not distort measurements.
+138,69,Bengali,Complex,পারফরম্যান্স মাপার আগে ওয়ার্ম-আপ রান কেন ব্যবহার করা হয় ব্যাখ্যা করো।,ওয়ার্ম-আপ মডেল ও GPU প্রস্তুত করে যাতে প্রাথমিক অতিরিক্ত সময় মাপকে বিকৃত না করে।
+139,70,English,Complex,Why should a research project report both average and variation in results?,"The average shows typical performance, while variation shows how stable the measurements are."
+140,70,Bengali,Complex,গবেষণা প্রকল্পে গড় ফলাফল এবং ফলাফলের পরিবর্তন দুটোই কেন জানানো উচিত?,"গড় ফলাফল সাধারণ কর্মক্ষমতা দেখায়, আর পরিবর্তন ফলাফল কতটা স্থিতিশীল তা জানায়।"
+141,71,English,Complex,Explain how energy-efficient inference can reduce environmental impact.,Using less energy per request can reduce electricity demand and related carbon emissions.
+142,71,Bengali,Complex,শক্তি-দক্ষ ইনফারেন্স কীভাবে পরিবেশগত প্রভাব কমাতে পারে ব্যাখ্যা করো।,প্রতিটি অনুরোধে কম শক্তি ব্যবহার করলে বিদ্যুতের চাহিদা এবং সংশ্লিষ্ট কার্বন নিঃসরণ কমতে পারে।
+143,72,English,Complex,Why is Bengali important in multilingual AI research?,Bengali is spoken by many people but can be underrepresented in training data and language technology.
+144,72,Bengali,Complex,বহুভাষিক AI গবেষণায় বাংলা ভাষা কেন গুরুত্বপূর্ণ?,"বাংলা বহু মানুষের ভাষা, কিন্তু প্রশিক্ষণ ডেটা ও ভাষা প্রযুক্তিতে এটি তুলনামূলকভাবে কম প্রতিনিধিত্ব পেতে পারে।"
+145,73,English,Complex,Explain why a quality check is needed after adaptive routing.,Efficiency improvements are useful only if the chosen model still provides an acceptable answer.
+146,73,Bengali,Complex,অভিযোজিত রাউটিংয়ের পরে গুণগত মান পরীক্ষা কেন প্রয়োজন ব্যাখ্যা করো।,দক্ষতা বৃদ্ধি তখনই উপকারী যখন নির্বাচিত মডেল গ্রহণযোগ্য মানের উত্তর দিতে পারে।
+147,74,English,Complex,Describe the purpose of a baseline in an experiment.,A baseline provides a standard comparison point for evaluating a new method.
+148,74,Bengali,Complex,একটি পরীক্ষায় বেসলাইনের উদ্দেশ্য বর্ণনা করো।,বেসলাইন একটি মানদণ্ড দেয় যার সঙ্গে নতুন পদ্ধতির ফল তুলনা করা যায়।
+149,75,English,Complex,Why should random order be used when running multiple test questions?,"Random order reduces systematic bias from thermal changes, caching, and other time-related effects."
+150,75,Bengali,Complex,একাধিক পরীক্ষার প্রশ্ন চালানোর সময় এলোমেলো ক্রম ব্যবহার করা কেন উচিত?,"এলোমেলো ক্রম তাপমাত্রা পরিবর্তন, ক্যাশিং এবং অন্যান্য সময়-সম্পর্কিত প্রভাব থেকে পক্ষপাত কমায়।"
+151,76,English,Complex,Briefly explain why fewer tokens can reduce language model computation.,"Fewer tokens require fewer processing operations, so computation time and energy can decrease."
+152,76,Bengali,Complex,সংক্ষেপে ভাষা মডেলে কম টোকেন থাকলে গণনার খরচ কেন কমতে পারে ব্যাখ্যা করো।,"কম টোকেন প্রক্রিয়াকরণে কম গণনা লাগে, তাই সময় ও শক্তির খরচ কমতে পারে।"
+153,77,English,Complex,Briefly compare static inference and adaptive model routing.,"Static inference uses the same model for every request, while adaptive routing selects resources according to query complexity."
+154,77,Bengali,Complex,সংক্ষেপে স্থির ইনফারেন্স এবং অভিযোজিত মডেল রাউটিংয়ের তুলনা করো।,"স্থির ইনফারেন্সে সব প্রশ্নে একই মডেল ব্যবহৃত হয়, আর অভিযোজিত রাউটিংয়ে প্রশ্নের জটিলতা অনুযায়ী রিসোর্স নির্বাচন করা হয়।"
+155,78,English,Complex,Briefly why can Bengali require more tokens than English in a multilingual tokenizer?,A tokenizer less optimized for Bengali may split Bengali script and words into more subword units.
+156,78,Bengali,Complex,সংক্ষেপে বহুভাষিক টোকেনাইজারে বাংলা ভাষায় ইংরেজির চেয়ে বেশি টোকেন কেন লাগতে পারে?,বাংলার জন্য কম উপযোগী টোকেনাইজার বাংলা লিপি ও শব্দকে বেশি সাবওয়ার্ডে ভাগ করতে পারে।
+157,79,English,Complex,Briefly explain how a smaller model can reduce inference cost for easy questions.,A smaller model has fewer parameters and generally uses less computation and memory per token.
+158,79,Bengali,Complex,সংক্ষেপে সহজ প্রশ্নের জন্য ছোট মডেল ব্যবহার করলে ইনফারেন্স খরচ কীভাবে কমে ব্যাখ্যা করো।,ছোট মডেলে কম প্যারামিটার থাকে এবং প্রতিটি টোকেনের জন্য কম গণনা ও মেমোরি লাগে।
+159,80,English,Complex,Briefly describe one risk of aggressive early exit in a language model.,The model may stop too early and produce an incomplete or less accurate answer.
+160,80,Bengali,Complex,সংক্ষেপে ভাষা মডেলে খুব দ্রুত আর্লি এক্সিট ব্যবহারের একটি ঝুঁকি বর্ণনা করো।,মডেল খুব দ্রুত গণনা বন্ধ করলে উত্তর অসম্পূর্ণ বা কম সঠিক হতে পারে।
+161,81,English,Complex,Briefly why should English and Bengali questions be semantically parallel in an experiment?,Parallel questions control content difficulty and allow language-related differences to be measured more fairly.
+162,81,Bengali,Complex,সংক্ষেপে একটি পরীক্ষায় ইংরেজি ও বাংলা প্রশ্ন অর্থগতভাবে সমতুল্য হওয়া কেন জরুরি?,সমতুল্য প্রশ্ন বিষয়ের কঠিনতা নিয়ন্ত্রণ করে ভাষাগত পার্থক্য ন্যায্যভাবে মাপতে সাহায্য করে।
+163,82,English,Complex,Briefly explain why latency alone is not equal to energy consumption.,"Energy depends on both power and time, so equal latency may still consume different amounts of energy."
+164,82,Bengali,Complex,সংক্ষেপে শুধু লেটেন্সি দিয়ে শক্তি খরচ পুরোপুরি বোঝা যায় না কেন ব্যাখ্যা করো।,"শক্তি খরচ সময় ও পাওয়ার দুটির উপর নির্ভর করে, তাই একই লেটেন্সিতেও ভিন্ন শক্তি খরচ হতে পারে।"
+165,83,English,Complex,Briefly how can language-specific calibration improve adaptive inference?,It tunes thresholds or routing decisions to match each language's tokenization and model behavior.
+166,83,Bengali,Complex,সংক্ষেপে ভাষা-নির্দিষ্ট ক্যালিব্রেশন কীভাবে অভিযোজিত ইনফারেন্স উন্নত করতে পারে?,এটি প্রতিটি ভাষার টোকেনাইজেশন ও মডেল আচরণের সঙ্গে মিল রেখে থ্রেশহোল্ড বা রাউটিং সিদ্ধান্ত ঠিক করতে পারে।
+167,84,English,Complex,Briefly explain one limitation of an estimated energy proxy.,It does not directly measure actual hardware energy in Joules and may miss some system components.
+168,84,Bengali,Complex,সংক্ষেপে আনুমানিক এনার্জি প্রক্সির একটি সীমাবদ্ধতা ব্যাখ্যা করো।,এটি সরাসরি জুলে হার্ডওয়্যার শক্তি মাপে না এবং সিস্টেমের সব উপাদানের খরচ নাও ধরতে পারে।
+169,85,English,Complex,Briefly why are repeated experiment runs useful when measuring model latency?,"Repeated runs reduce random timing noise, warm-up effects, and temporary hardware variation."
+170,85,Bengali,Complex,সংক্ষেপে মডেলের লেটেন্সি মাপার সময় একই পরীক্ষা বারবার চালানো কেন উপকারী?,"বারবার চালালে র‌্যান্ডম সময়ের পরিবর্তন, ওয়ার্ম-আপ প্রভাব এবং হার্ডওয়্যার ভ্যারিয়েশন কমে যায়।"
+171,86,English,Complex,Briefly explain why model size affects inference latency.,Larger models have more parameters and usually require more computation for each token.
+172,86,Bengali,Complex,সংক্ষেপে মডেলের আকার ইনফারেন্স লেটেন্সিকে কেন প্রভাবিত করে ব্যাখ্যা করো।,বড় মডেলে বেশি প্যারামিটার থাকে এবং প্রতিটি টোকেনের জন্য সাধারণত বেশি গণনা লাগে।
+173,87,English,Complex,Briefly describe how tokenization affects the context window of a language model.,Text that uses more tokens fills a limited context window faster and leaves less room for other content.
+174,87,Bengali,Complex,সংক্ষেপে টোকেনাইজেশন ভাষা মডেলের কনটেক্সট উইন্ডোকে কীভাবে প্রভাবিত করে বর্ণনা করো।,বেশি টোকেন ব্যবহার করা লেখা সীমিত কনটেক্সট উইন্ডো দ্রুত পূর্ণ করে এবং অন্য বিষয়ের জন্য কম জায়গা রাখে।
+175,88,English,Complex,Briefly why is output length important for language model serving cost?,"Each generated token requires computation, so longer outputs usually increase serving cost."
+176,88,Bengali,Complex,সংক্ষেপে ভাষা মডেল সার্ভিংয়ের খরচে আউটপুটের দৈর্ঘ্য কেন গুরুত্বপূর্ণ?,"প্রতিটি তৈরি হওয়া টোকেনের জন্য গণনা লাগে, তাই দীর্ঘ আউটপুট সাধারণত সার্ভিং খরচ বাড়ায়।"
+177,89,English,Complex,Briefly explain how batch size can affect GPU efficiency.,"A suitable batch size can improve GPU utilization, but a very large batch may exceed memory limits."
+178,89,Bengali,Complex,সংক্ষেপে ব্যাচ সাইজ কীভাবে GPU দক্ষতাকে প্রভাবিত করতে পারে ব্যাখ্যা করো।,"উপযুক্ত ব্যাচ সাইজ GPU ব্যবহার বাড়াতে পারে, কিন্তু খুব বড় ব্যাচ মেমোরি সীমা অতিক্রম করতে পারে।"
+179,90,English,Complex,Briefly why is it important to keep hardware settings fixed during an experiment?,Fixed settings reduce confounding factors and make results between conditions comparable.
+180,90,Bengali,Complex,সংক্ষেপে একটি পরীক্ষার সময় হার্ডওয়্যার সেটিংস স্থির রাখা কেন গুরুত্বপূর্ণ?,স্থির সেটিংস বিভ্রান্তিকর প্রভাব কমায় এবং বিভিন্ন অবস্থার ফল তুলনাযোগ্য করে।
+181,91,English,Complex,Briefly explain the difference between a token and a word.,"A word is a linguistic unit, while a token is produced by a tokenizer and may be a whole word or part of one."
+182,91,Bengali,Complex,সংক্ষেপে টোকেন এবং শব্দের মধ্যে পার্থক্য ব্যাখ্যা করো।,"শব্দ একটি ভাষাগত একক, আর টোকেন টোকেনাইজার তৈরি করে; এটি পুরো শব্দ বা শব্দের অংশ হতে পারে।"
+183,92,English,Complex,Briefly why can a fixed token-count complexity rule be unfair across languages?,"Equivalent text can have different token counts across languages, so token count may reflect tokenizer behavior rather than true difficulty."
+184,92,Bengali,Complex,সংক্ষেপে স্থির টোকেন-সংখ্যাভিত্তিক জটিলতার নিয়ম বিভিন্ন ভাষার জন্য কেন অন্যায্য হতে পারে?,"সমতুল্য লেখায় বিভিন্ন ভাষায় ভিন্ন টোকেন সংখ্যা হতে পারে, তাই টোকেন সংখ্যা আসল জটিলতার বদলে টোকেনাইজারের আচরণ দেখাতে পারে।"
+185,93,English,Complex,Briefly describe one advantage of using open-source models in research.,"Researchers can inspect, reproduce, modify, and measure the model locally."
+186,93,Bengali,Complex,সংক্ষেপে গবেষণায় ওপেন-সোর্স মডেল ব্যবহারের একটি সুবিধা বর্ণনা করো।,"গবেষকরা মডেলটি পরীক্ষা, পুনরুৎপাদন, পরিবর্তন এবং স্থানীয়ভাবে পরিমাপ করতে পারেন।"
+187,94,English,Complex,Briefly explain why a warm-up run is used before performance measurement.,Warm-up prepares the model and GPU so initial overhead does not distort measurements.
+188,94,Bengali,Complex,সংক্ষেপে পারফরম্যান্স মাপার আগে ওয়ার্ম-আপ রান কেন ব্যবহার করা হয় ব্যাখ্যা করো।,ওয়ার্ম-আপ মডেল ও GPU প্রস্তুত করে যাতে প্রাথমিক অতিরিক্ত সময় মাপকে বিকৃত না করে।
+189,95,English,Complex,Briefly why should a research project report both average and variation in results?,"The average shows typical performance, while variation shows how stable the measurements are."
+190,95,Bengali,Complex,সংক্ষেপে গবেষণা প্রকল্পে গড় ফলাফল এবং ফলাফলের পরিবর্তন দুটোই কেন জানানো উচিত?,"গড় ফলাফল সাধারণ কর্মক্ষমতা দেখায়, আর পরিবর্তন ফলাফল কতটা স্থিতিশীল তা জানায়।"
+191,96,English,Complex,Briefly explain how energy-efficient inference can reduce environmental impact.,Using less energy per request can reduce electricity demand and related carbon emissions.
+192,96,Bengali,Complex,সংক্ষেপে শক্তি-দক্ষ ইনফারেন্স কীভাবে পরিবেশগত প্রভাব কমাতে পারে ব্যাখ্যা করো।,প্রতিটি অনুরোধে কম শক্তি ব্যবহার করলে বিদ্যুতের চাহিদা এবং সংশ্লিষ্ট কার্বন নিঃসরণ কমতে পারে।
+193,97,English,Complex,Briefly why is Bengali important in multilingual AI research?,Bengali is spoken by many people but can be underrepresented in training data and language technology.
+194,97,Bengali,Complex,সংক্ষেপে বহুভাষিক AI গবেষণায় বাংলা ভাষা কেন গুরুত্বপূর্ণ?,"বাংলা বহু মানুষের ভাষা, কিন্তু প্রশিক্ষণ ডেটা ও ভাষা প্রযুক্তিতে এটি তুলনামূলকভাবে কম প্রতিনিধিত্ব পেতে পারে।"
+195,98,English,Complex,Briefly explain why a quality check is needed after adaptive routing.,Efficiency improvements are useful only if the chosen model still provides an acceptable answer.
+196,98,Bengali,Complex,সংক্ষেপে অভিযোজিত রাউটিংয়ের পরে গুণগত মান পরীক্ষা কেন প্রয়োজন ব্যাখ্যা করো।,দক্ষতা বৃদ্ধি তখনই উপকারী যখন নির্বাচিত মডেল গ্রহণযোগ্য মানের উত্তর দিতে পারে।
+197,99,English,Complex,Briefly describe the purpose of a baseline in an experiment.,A baseline provides a standard comparison point for evaluating a new method.
+198,99,Bengali,Complex,সংক্ষেপে একটি পরীক্ষায় বেসলাইনের উদ্দেশ্য বর্ণনা করো।,বেসলাইন একটি মানদণ্ড দেয় যার সঙ্গে নতুন পদ্ধতির ফল তুলনা করা যায়।
+199,100,English,Complex,Briefly why should random order be used when running multiple test questions?,"Random order reduces systematic bias from thermal changes, caching, and other time-related effects."
+200,100,Bengali,Complex,সংক্ষেপে একাধিক পরীক্ষার প্রশ্ন চালানোর সময় এলোমেলো ক্রম ব্যবহার করা কেন উচিত?,"এলোমেলো ক্রম তাপমাত্রা পরিবর্তন, ক্যাশিং এবং অন্যান্য সময়-সম্পর্কিত প্রভাব থেকে পক্ষপাত কমায়।"
