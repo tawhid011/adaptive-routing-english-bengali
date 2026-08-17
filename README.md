@@ -29,6 +29,5 @@ src/        Optional Python source files
 ## Group members
 
 - Tawhid Hossain Tomal — 2023-1-60-197
-- Fatema Akter Nishi — 2023-1-60-256
 - Hossain Sheikh — 2020-1-60-201
-- Nahidul Islam — 2022-3-60-072
+- Sanjida Islam Munia - 2023--2-60-050
