@@ -18,13 +18,14 @@ data/       Dataset CSV file
 docs/       Screenshots and documentation
 figures/    Project-generated charts and figures
 results/    Experimental CSV outputs
-src/        Optional Python source files
 
 ## How to run
 
 1. Open adaptive_routing_english_bengali.ipynb in Google Colab.
 2. Select a GPU runtime if available.
 3. Run notebook cells from top to bottom.
+
+To run locally instead of Colab: `pip install -r requirements.txt`.
 
 ## Group members
 
